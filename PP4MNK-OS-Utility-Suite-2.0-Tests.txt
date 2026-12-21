@@ -1,0 +1,34 @@
+test_all_hashes_and_mapping (test_installer.Bundles.test_all_hashes_and_mapping) ... ok
+test_already_detected (test_installer.Bundles.test_already_detected) ... ok
+test_dangling_symlink_block (test_installer.Bundles.test_dangling_symlink_block) ... ok
+test_dependencies (test_installer.Bundles.test_dependencies) ... ok
+test_existing_file_block (test_installer.Bundles.test_existing_file_block) ... ok
+test_hash_rejection (test_installer.Bundles.test_hash_rejection) ... ok
+test_no_duplicate_paths (test_installer.Bundles.test_no_duplicate_paths) ... ok
+test_non_target_refused (test_installer.Bundles.test_non_target_refused) ... ok
+test_optional_not_default (test_installer.Bundles.test_optional_not_default) ... ok
+test_registration_old_version (test_installer.Bundles.test_registration_old_version) ... ok
+test_disk_unavailable (test_suite.DiagnosisTests.test_disk_unavailable) ... ok
+test_kv_no_execution (test_suite.DiagnosisTests.test_kv_no_execution) ... ok
+test_live (test_suite.DiagnosisTests.test_live) ... ok
+test_mem (test_suite.DiagnosisTests.test_mem) ... ok
+test_missing_interfaces (test_suite.DiagnosisTests.test_missing_interfaces) ... ok
+test_pupmode13_no_false_ram_save (test_suite.DiagnosisTests.test_pupmode13_no_false_ram_save) ... ok
+test_report_bilingual (test_suite.DiagnosisTests.test_report_bilingual) ... ok
+test_route_empty (test_suite.DiagnosisTests.test_route_empty) ... ok
+test_desktop_alias (test_suite.DiscoveryTests.test_desktop_alias) ... ok
+test_executable_only (test_suite.DiscoveryTests.test_executable_only) ... ok
+test_hidden_invalid (test_suite.DiscoveryTests.test_hidden_invalid) ... ok
+test_missing (test_suite.DiscoveryTests.test_missing) ... ok
+test_unique_keys (test_suite.DiscoveryTests.test_unique_keys) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.020s
+
+OK
+
+Outer PET and 14 nested PETs: PASS (archive roots, package specs, SHA-256, MD5).
+Python syntax, shell syntax, GTK3 import and CSS: PASS
+Text diagnosis and --list-bundles on Debian 13: PASS
+No actual PET installed in the test system; installation and GUI interaction on TrixiePup remain untested.
+PET SHA256: ad3febbe6caf1e55ed1bfdc141ff95c6c144bb0ba2695b526b6af0567b56fe37
